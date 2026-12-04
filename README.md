@@ -2,4 +2,4 @@
 
 Texto alterado no repositório local
 
-Texto alterado via Github web.
+Texto alterado via Github web.(2)
